@@ -3,46 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a0f1e">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
 <title>Menu | Love Bites Pizza</title>
 <meta name="description" content="Full menu for Love Bites Pizza — pizzas, deals, wings, fryer favorites, poutine, salads, and drinks. Winnipeg, MB.">
 
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=3">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Love Bites Pizza">
 <meta property="og:title" content="Menu | Love Bites Pizza">
 <meta property="og:description" content="Full menu for Love Bites Pizza — pizzas, deals, wings, fryer favorites, poutine, salads, and drinks. Winnipeg, MB.">
 <meta property="og:url" content="https://www.lovebitespizza.ca/menu.html">
-<meta property="og:image" content="https://www.lovebitespizza.ca/assets/logo.jpg">
-<meta property="og:image:width" content="1380">
-<meta property="og:image:height" content="752">
+<meta property="og:image" content="https://www.lovebitespizza.ca/assets/social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Menu | Love Bites Pizza">
 <meta name="twitter:description" content="Full menu for Love Bites Pizza — pizzas, deals, wings, fryer favorites, poutine, salads, and drinks. Winnipeg, MB.">
-<meta name="twitter:image" content="https://www.lovebitespizza.ca/assets/logo.jpg">
+<meta name="twitter:image" content="https://www.lovebitespizza.ca/assets/social-card.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 
 <header class="site-header">
   <nav class="nav container">
     <a href="index.html" class="logo">
-      <img src="assets/logo.jpg" alt="Love Bites Pizza logo" class="logo-mark">
-      <span class="logo-text">Love Bites Pizza</span>
+      <img src="assets/logo-badge.png" alt="" class="logo-mark" width="60" height="60">
+      <img src="assets/logo-wordmark.png" alt="Love Bites Pizza" class="logo-word" width="135" height="42">
     </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
+    <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
     </ul>
   </nav>
@@ -51,17 +48,20 @@
 <main>
 
   <section class="menu menu-page" id="menu">
+    <div class="page-hero">
     <div class="container">
-      <p class="eyebrow center">The Menu</p>
-      <h2 class="center">Pick Your Poison</h2>
-      <p class="section-sub center">From The Main Squeezes to The Love Language Combos — there's something for every relationship status.</p>
+      <h2 class="center">Our Menu</h2>
+      <p class="section-sub center">From Specialized Pizza to Sides &amp; More</p>
+    </div>
+    </div>
+    <div class="container">
 
       <div class="menu-tabs" role="tablist">
-        <button class="tab-btn active" data-target="pizzas" role="tab" aria-selected="true">🍕 The Main Squeezes</button>
-        <button class="tab-btn" data-target="combos" role="tab" aria-selected="false">💑 Love Language Combos</button>
-        <button class="tab-btn" data-target="fryer" role="tab" aria-selected="false">🍟 Side Chicks &amp; Fryer</button>
-        <button class="tab-btn" data-target="salads" role="tab" aria-selected="false">🥗 Fresh Flings</button>
-        <button class="tab-btn" data-target="sips" role="tab" aria-selected="false">🥤 Sips &amp; Dips</button>
+        <button class="tab-btn active" data-target="pizzas" role="tab" aria-selected="true">Pizza</button>
+        <button class="tab-btn" data-target="deals" role="tab" aria-selected="false">Deals</button>
+        <button class="tab-btn" data-target="fryer" role="tab" aria-selected="false">Sides &amp; More</button>
+        <button class="tab-btn" data-target="salads" role="tab" aria-selected="false">Salad</button>
+        <button class="tab-btn" data-target="sips" role="tab" aria-selected="false">Drinks &amp; Dips</button>
       </div>
 
       <!-- PIZZAS -->
@@ -69,7 +69,7 @@
         <div class="menu-groups">
 
           <section class="menu-group wide">
-            <h3 class="group-title">Specialty Pizzas</h3>
+            <h3 class="group-title">Specialized Pizza</h3>
             <ul class="item-list">
               <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>S</span><span>M</span><span>L</span><span>XL</span></div></li>
               <li class="item"><div><span class="item-name">Tandoori Paneer</span><p class="item-desc">Cheese, tandoori sauce, tandoori paneer, green pepper, red onion</p></div><div class="prices"><span>$9.99</span><span>$14.99</span><span>$19.99</span><span>$24.99</span></div></li>
@@ -85,13 +85,13 @@
           </section>
 
           <section class="menu-group wide">
-            <h3 class="group-title">Build Your Own</h3>
+            <h3 class="group-title">Single Pizza</h3>
             <ul class="item-list">
               <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>S</span><span>M</span><span>L</span><span>XL</span></div></li>
               <li class="item"><div><span class="item-name">Pizza with 1 topping</span></div><div class="prices"><span>$7.49</span><span>$9.49</span><span>$10.49</span><span>$11.49</span></div></li>
-              <li class="item"><div><span class="item-name">Each extra topping</span><p class="item-desc">Any veggie or meat below</p></div><div class="prices"><span>$1.29</span><span>$1.49</span><span>$1.99</span><span>$2.49</span></div></li>
-              <li class="item"><div><span class="item-name">Chicken</span></div><div class="prices"><span>$1.49</span><span>$1.99</span><span>$2.99</span><span>$3.49</span></div></li>
-              <li class="item"><div><span class="item-name">Paneer</span></div><div class="prices"><span>$1.99</span><span>$2.49</span><span>$3.49</span><span>$4.49</span></div></li>
+              <li class="item"><div><span class="item-name">Extra topping</span><p class="item-desc">Any veggie or meat below</p></div><div class="prices"><span>$1.29</span><span>$1.49</span><span>$1.99</span><span>$2.49</span></div></li>
+              <li class="item"><div><span class="item-name">Chicken topping</span></div><div class="prices"><span>$1.49</span><span>$1.99</span><span>$2.99</span><span>$3.49</span></div></li>
+              <li class="item"><div><span class="item-name">Paneer topping</span></div><div class="prices"><span>$1.99</span><span>$2.49</span><span>$3.49</span><span>$4.49</span></div></li>
             </ul>
 
             <h4 class="pill-heading">Veggies</h4>
@@ -102,23 +102,18 @@
             <ul class="pill-list">
               <li>Ground Beef</li><li>Italian Sausage</li><li>Bacon Crumbles</li><li>Ham</li><li>Salami</li><li>Pepperoni</li>
             </ul>
-            <p class="group-note">Every pizza and deal comes with your choice of crust and sauce.</p>
-            <h4 class="pill-heading">Crust</h4>
-            <ul class="pill-list">
-              <li>Thin</li><li>Regular</li><li>Thick</li>
-            </ul>
-            <h4 class="pill-heading">Sauce</h4>
-            <ul class="pill-list">
-              <li>Italian Pizza Sauce</li><li>BBQ</li><li>Tandoori</li><li>Butter Chicken</li><li>Pesto</li><li>Creamy Garlic</li><li>Buffalo</li>
-            </ul>
           </section>
 
           <section class="menu-group">
-            <h3 class="group-title">Calzones</h3>
-            <ul class="item-list">
-              <li class="item"><div><span class="item-name">Pepperoni Calzone</span></div><div class="prices"><span>$8.99</span></div></li>
-              <li class="item"><div><span class="item-name">Veggie Calzone</span><p class="item-desc">Any 2 veggie toppings</p></div><div class="prices"><span>$8.99</span></div></li>
-              <li class="item"><div><span class="item-name">Meat Calzone</span><p class="item-desc">Any 2 meat toppings</p></div><div class="prices"><span>$9.99</span></div></li>
+            <h3 class="group-title">Crust &amp; Pizza Base Sauce</h3>
+            <p class="group-note">Every pizza and deal comes with your choice of crust and sauce.</p>
+            <h4 class="pill-heading">Choose your crust</h4>
+            <ul class="pill-list">
+              <li>Thin</li><li>Regular</li><li>Thick</li>
+            </ul>
+            <h4 class="pill-heading">Choose your pizza base sauce</h4>
+            <ul class="pill-list">
+              <li>Italian Pizza Sauce</li><li>BBQ</li><li>Tandoori</li><li>Butter Chicken</li><li>Pesto</li><li>Creamy Garlic</li><li>Buffalo</li>
             </ul>
           </section>
 
@@ -132,8 +127,9 @@
         </div>
       </div>
 
-      <!-- COMBOS -->
-      <div class="menu-panel" id="combos" role="tabpanel">
+      <!-- DEALS -->
+      <div class="menu-panel" id="deals" role="tabpanel">
+        <h3 class="group-title center">Deals</h3>
         <p class="panel-note">Add Cheesy Garlic Breadsticks to any deal for <strong>$6.49</strong>. Pick your crust and sauce on every pizza.</p>
         <div class="menu-grid combo-grid">
           <article class="menu-card">
@@ -189,34 +185,16 @@
         </div>
       </div>
 
-      <!-- FRYER -->
+      <!-- SIDES & MORE -->
       <div class="menu-panel" id="fryer" role="tabpanel">
-        <div class="menu-groups">
+        <div class="menu-groups flow">
 
           <section class="menu-group">
-            <h3 class="group-title">Chicken</h3>
+            <h3 class="group-title">Sides</h3>
             <ul class="item-list">
               <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>Reg</span><span>Large</span></div></li>
               <li class="item"><div><span class="item-name">Chicken Strips</span><p class="item-desc">3 pc or 5 pc, with 1 dip</p></div><div class="prices"><span>$7.99</span><span>$13.99</span></div></li>
               <li class="item"><div><span class="item-name">Chicken Popcorn</span><p class="item-desc">&frac14; lb or &frac12; lb, with 1 dip</p></div><div class="prices"><span>$7.99</span><span>$13.99</span></div></li>
-            </ul>
-          </section>
-
-          <section class="menu-group">
-            <h3 class="group-title">Wings &amp; Bites</h3>
-            <ul class="item-list">
-              <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>6 pc</span><span>12 pc</span></div></li>
-              <li class="item"><div><span class="item-name">Chicken Wings</span></div><div class="prices"><span>$8.99</span><span>$15.99</span></div></li>
-              <li class="item"><div><span class="item-name">Breaded Chicken Wings</span></div><div class="prices"><span>$8.99</span><span>$15.99</span></div></li>
-              <li class="item"><div><span class="item-name">Chicken Bites</span></div><div class="prices"><span>$8.99</span><span>$15.99</span></div></li>
-            </ul>
-            <p class="group-note">Sauce on the side or tossed: Hot Sauce, Honey Garlic, BBQ, Buffalo or Chipotle.</p>
-          </section>
-
-          <section class="menu-group">
-            <h3 class="group-title">Fried Snacks</h3>
-            <ul class="item-list">
-              <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>Reg</span><span>Large</span></div></li>
               <li class="item"><div><span class="item-name">Jalape&ntilde;o Dippers</span><p class="item-desc">6 pc or 12 pc, with 1 dip</p></div><div class="prices"><span>$7.99</span><span>$13.99</span></div></li>
               <li class="item"><div><span class="item-name">Mozzarella Sticks</span><p class="item-desc">5 pc or 10 pc, with 1 dip</p></div><div class="prices"><span>$7.99</span><span>$11.99</span></div></li>
               <li class="item"><div><span class="item-name">Tots</span><p class="item-desc">With 1 dip</p></div><div class="prices"><span>$7.99</span><span>$11.99</span></div></li>
@@ -225,15 +203,6 @@
               <li class="item"><div><span class="item-name">Crispy Fries</span></div><div class="prices"><span>$4.99</span><span>$7.99</span></div></li>
               <li class="item"><div><span class="item-name">Curly Fries</span></div><div class="prices"><span>$4.99</span><span>$7.99</span></div></li>
             </ul>
-          </section>
-
-          <section class="menu-group">
-            <h3 class="group-title">Wing &amp; Bite Combos</h3>
-            <ul class="item-list">
-              <li class="item"><div><span class="item-name">5 Wings or Bites</span><p class="item-desc">With 1 dip, a pop and your choice of wedges, fries, onion rings or tots</p></div><div class="prices"><span>$11.99</span></div></li>
-              <li class="item"><div><span class="item-name">10 Wings or Bites</span><p class="item-desc">With 1 dip, a pop and your choice of wedges, fries, onion rings or tots</p></div><div class="prices"><span>$18.99</span></div></li>
-            </ul>
-            <p class="group-note">Sauce on the side or tossed: Hot Sauce, Honey Garlic, BBQ, Buffalo or Chipotle.</p>
           </section>
 
           <section class="menu-group">
@@ -248,7 +217,27 @@
           </section>
 
           <section class="menu-group">
-            <h3 class="group-title">Poutine</h3>
+            <h3 class="group-title">Chicken Wings</h3>
+            <ul class="item-list">
+              <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>6 pc</span><span>12 pc</span></div></li>
+              <li class="item"><div><span class="item-name">Chicken Wings</span></div><div class="prices"><span>$8.99</span><span>$15.99</span></div></li>
+              <li class="item"><div><span class="item-name">Breaded Chicken Wings</span></div><div class="prices"><span>$8.99</span><span>$15.99</span></div></li>
+              <li class="item"><div><span class="item-name">Chicken Bites</span></div><div class="prices"><span>$8.99</span><span>$15.99</span></div></li>
+            </ul>
+            <p class="group-note">Sauce on the side or tossed: Hot Sauce, Honey Garlic, BBQ, Buffalo or Chipotle.</p>
+          </section>
+
+          <section class="menu-group">
+            <h3 class="group-title">Wing/Bite Combos</h3>
+            <ul class="item-list">
+              <li class="item"><div><span class="item-name">5 Wings or Bites</span><p class="item-desc">With 1 dip, a pop and your choice of wedges, fries, onion rings or tots</p></div><div class="prices"><span>$11.99</span></div></li>
+              <li class="item"><div><span class="item-name">10 Wings or Bites</span><p class="item-desc">With 1 dip, a pop and your choice of wedges, fries, onion rings or tots</p></div><div class="prices"><span>$18.99</span></div></li>
+            </ul>
+            <p class="group-note">Sauce on the side or tossed: Hot Sauce, Honey Garlic, BBQ, Buffalo or Chipotle.</p>
+          </section>
+
+          <section class="menu-group">
+            <h3 class="group-title">Poutines</h3>
             <ul class="item-list">
               <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>Reg</span><span>Large</span></div></li>
               <li class="item"><div><span class="item-name">Traditional Poutine</span></div><div class="prices"><span>$6.99</span><span>$9.99</span></div></li>
@@ -261,15 +250,7 @@
           </section>
 
           <section class="menu-group">
-            <h3 class="group-title">Nachos</h3>
-            <ul class="item-list">
-              <li class="item"><div><span class="item-name">Loaded Veg Nachos</span><p class="item-desc">Onion, green pepper, black olives, jalape&ntilde;os, mozzarella, 3-cheese blend</p></div><div class="prices"><span>$12.99</span></div></li>
-              <li class="item"><div><span class="item-name">Meaty Loaded Nachos</span><p class="item-desc">Everything on the veg nachos, plus bacon crumbles, beef or chicken</p></div><div class="prices"><span>$13.99</span></div></li>
-            </ul>
-          </section>
-
-          <section class="menu-group">
-            <h3 class="group-title">Chicken Sandwiches</h3>
+            <h3 class="group-title">Chicken Sandwich</h3>
             <ul class="item-list">
               <li class="item"><div><span class="item-name">Classic Chicken Sandwich</span></div><div class="prices"><span>$7.99</span></div></li>
               <li class="item"><div><span class="item-name">Creamy Garlic Chicken Sandwich</span></div><div class="prices"><span>$7.99</span></div></li>
@@ -278,14 +259,31 @@
             </ul>
           </section>
 
+          <section class="menu-group">
+            <h3 class="group-title">Calzone</h3>
+            <ul class="item-list">
+              <li class="item"><div><span class="item-name">Pepperoni Calzone</span></div><div class="prices"><span>$8.99</span></div></li>
+              <li class="item"><div><span class="item-name">Veggie Calzone</span><p class="item-desc">Any 2 veggie toppings</p></div><div class="prices"><span>$8.99</span></div></li>
+              <li class="item"><div><span class="item-name">Meat Calzone</span><p class="item-desc">Any 2 meat toppings</p></div><div class="prices"><span>$9.99</span></div></li>
+            </ul>
+          </section>
+
+          <section class="menu-group">
+            <h3 class="group-title">Nachos</h3>
+            <ul class="item-list">
+              <li class="item"><div><span class="item-name">Loaded Veg Nachos</span><p class="item-desc">Onion, green pepper, black olives, jalape&ntilde;os, mozzarella, 3-cheese blend</p></div><div class="prices"><span>$12.99</span></div></li>
+              <li class="item"><div><span class="item-name">Meaty Loaded Nachos</span><p class="item-desc">Everything on the veg nachos, plus bacon crumbles, beef or chicken</p></div><div class="prices"><span>$13.99</span></div></li>
+            </ul>
+          </section>
+
         </div>
       </div>
 
-      <!-- SALADS -->
+      <!-- SALAD -->
       <div class="menu-panel" id="salads" role="tabpanel">
         <div class="menu-groups single">
           <section class="menu-group">
-            <h3 class="group-title">Salads</h3>
+            <h3 class="group-title">Salad</h3>
             <ul class="item-list">
               <li class="item price-head" aria-hidden="true"><span></span><div class="prices"><span>Reg</span><span>Large</span></div></li>
               <li class="item"><div><span class="item-name">Mediterranean Salad</span><p class="item-desc">Romaine, tomatoes, black olives, red onion, feta, Greek feta dressing</p></div><div class="prices"><span>$9.99</span><span>$12.99</span></div></li>
@@ -297,19 +295,16 @@
         </div>
       </div>
 
-      <!-- SIPS & DIPS -->
+      <!-- DRINKS & DIPS -->
       <div class="menu-panel" id="sips" role="tabpanel">
-        <div class="menu-groups">
+        <div class="menu-groups single">
           <section class="menu-group">
-            <h3 class="group-title">Drinks</h3>
+            <h3 class="group-title">Drinks &amp; Dips</h3>
             <ul class="item-list">
               <li class="item"><div><span class="item-name">Pop</span><p class="item-desc">Pepsi, Diet Pepsi, Iced Tea, Dr Pepper, Crush, 7 Up, Ginger Ale, Brisk</p></div><div class="prices"><span>$1.89</span></div></li>
               <li class="item"><div><span class="item-name">2L Bottle</span></div><div class="prices"><span>$4.99</span></div></li>
+              <li class="item"><div><span class="item-name">Dipping Sauce</span></div><div class="prices"><span>$1.49</span></div></li>
             </ul>
-          </section>
-          <section class="menu-group">
-            <h3 class="group-title">Dips</h3>
-            <p class="group-note">$1.49 each</p>
             <ul class="pill-list">
               <li>Hot Sauce</li><li>Creamy Garlic</li><li>Honey Garlic</li><li>Ranch</li><li>Cheddar Jalape&ntilde;o</li><li>BBQ</li><li>Chipotle</li><li>Sweet Chilli</li><li>Buffalo</li>
             </ul>
@@ -329,34 +324,23 @@
     <p>Loved your order? Tell Winnipeg about it.</p>
     <a href="https://share.google/c33As63cSi86P0ezQ" target="_blank" rel="noopener" class="btn btn-primary btn-small">Rate Us on Google</a>
   </div>
-  <div class="container footer-grid">
-    <div>
-      <a href="index.html" class="logo">
-        <img src="assets/logo.jpg" alt="Love Bites Pizza logo" class="logo-mark">
-        <span class="logo-text">Love Bites Pizza</span>
-      </a>
-      <p>Pizza &middot; Fryer &middot; Wings. Love at first bite.</p>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li><a href="tel:+14319987689">(431) 998-7689</a></li>
-        <li>612 Academy Rd, Winnipeg, MB R3N 0E6</li>
-        <li>Open daily 11am &ndash; 2am</li>
-        <li>Delivery available</li>
-        <li><a href="https://share.google/c33As63cSi86P0ezQ" target="_blank" rel="noopener">Get Directions &rarr;</a></li>
-      </ul>
-    </div>
+  <div class="container footer-info">
+    <a href="index.html" class="footer-logo">
+      <img src="assets/logo-badge.png" alt="" class="footer-badge" width="480" height="480">
+      <img src="assets/logo-wordmark-tagline.png" alt="Love Bites Pizza, love at first bite" class="footer-word" width="1004" height="440">
+    </a>
+    <p>Pizza &middot; Fryer &middot; Wings</p>
+    <p>612 Academy Rd, Winnipeg, MB R3N 0E6</p>
+    <p>Open daily 11am &ndash; 2am &middot; Delivery available</p>
+    <p class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="tel:+14319987689">Call (431) 998-7689</a>
+      <a href="https://share.google/c33As63cSi86P0ezQ" target="_blank" rel="noopener" aria-label="Get Directions (opens in a new tab)">Get Directions<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+    </p>
   </div>
   <p class="footer-bottom">&copy; <span id="year"></span> Love Bites Pizza. All rights reserved.</p>
 </footer>
 
-<script src="js/script.js?v=2"></script>
+<script src="js/script.js?v=3"></script>
 </body>
 </html>
